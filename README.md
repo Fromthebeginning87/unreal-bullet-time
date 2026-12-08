@@ -4,4 +4,8 @@ Unreal Engine shooter prototype
 • HUD: health, weapon, ammo
 • scene inspired by The Matrix (non-commercial, unofficial fan project)
 
-💻 github.com/Fromthebeginning87/unreal-bullet-time
+author: Witold W.
+
+
+https://github.com/user-attachments/assets/03dd3a87-bb79-4eaa-af91-a9fa1fccca66
+
