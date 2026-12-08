@@ -1,12 +1,7 @@
-Prototyp strzelanki w Unreal Engine
-• widok z pierwszej i trzeciej osoby
-• mechanika bullet time
-• HUD: zdrowie, broń, amunicja
-• scena inspirowana „Matrixem” (niekomercyjny, nieoficjalny projekt fanowski)
+Unreal Engine shooter prototype
+• first-person and third-person view
+• bullet time mechanic
+• HUD: health, weapon, ammo
+• scene inspired by The Matrix (non-commercial, unofficial fan project)
 
-💻 github.com/Fromthebeginning87/unreal-bullet-time 
-
-WItold W.
-
-https://github.com/user-attachments/assets/f1a45a30-8b6e-4cf0-84aa-81ce05a9f1cc
-
+💻 github.com/Fromthebeginning87/unreal-bullet-time
